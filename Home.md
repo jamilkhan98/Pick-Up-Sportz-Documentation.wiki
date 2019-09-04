@@ -1,0 +1,1 @@
+![Social Media Statistics](https://www.smartinsights.com/social-media-marketing/social-media-strategy/new-global-social-media-research/)
